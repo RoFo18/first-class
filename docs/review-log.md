@@ -37,3 +37,6 @@ Pushed back:
 1. "Control" card and question didn't trace: added "knows a course runs control to control" to the 4a expected answers (core knowledge to run the course).
 2. Removed a duplicate in 1b ("trashed places get closed" restated "the next group's visit").
 3. The dump labeled the two lashing diagram questions as photos; the dump now labels them as diagrams, and the stems match.
+
+## Pass 4 (Nov 27, 2026): CLEAN
+No material findings. Took the reviewer's optional one-line safety addition: view surfgrass from the Cove walkway and stay off Point La Jolla, which the City has closed (https://sandiego.gov/park-and-recreation/point-lajolla).

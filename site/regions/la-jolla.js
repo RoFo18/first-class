@@ -57,7 +57,7 @@ export const REGION = {
       ] },
       { h: "Surfgrass", img: { src: W("d/d3", "Phyllospadix_torreyi.jpg"), credit: "Photo: emcaselli, CC0, via Wikimedia Commons" }, p: [
         "Look for: long, bright green, grass-like strands draped over rocks at low tide. It's a flowering plant, not seaweed.",
-        "Where: the rocks below the Cove at low tide. Look, photograph, don't step on it.",
+        "Where: the rocks below the Cove at low tide. Look from the Cove walkway, photograph, don't step on it. Point La Jolla next to the Cove is closed, so stay off it.",
       ] },
       { h: "These don't count", p: [
         "Ice plant, the thick-leaved mat on the bluffs. It was brought in.",
