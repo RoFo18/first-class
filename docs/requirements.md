@@ -45,7 +45,7 @@ Expected at sign-off:
 - Cans and plastic containers: rinse, crush, pack out (recycle at home or where the site provides it).
 - Waste water: strain out food bits into the trash, then scatter the water well away from camp, trails and any lake or stream.
 - Grease: let it harden and pack it out.
-- Store trash at night like food: in a bear box or hung out of reach of animals (a locked car only where the rules allow it, never in bear country).
+- Store trash at night like food: in a bear box or hung out of reach of animals (a locked car only where the rules allow it; many bear-country parks don't).
 
 ## Tools
 
@@ -199,7 +199,7 @@ Explain how to obtain potable water in an emergency.
 Expected:
 - Potable means safe to drink. Use stored or bottled water first.
 - Safe sources inside the house: water heater tank (turn off its power or gas first), ice cubes, water in the pipes. Not pools, toilet bowls or waterbeds.
-- Unsure water: let it settle or strain it through cloth, then bring it to a rolling boil for one minute. Boiling does not remove chemicals or fuel.
+- Unsure water: let it settle or strain it through cloth, then bring it to a rolling boil for one minute (three minutes high in the mountains). Boiling does not remove chemicals or fuel.
 
 ## Fitness
 

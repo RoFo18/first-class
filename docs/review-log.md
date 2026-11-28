@@ -56,3 +56,7 @@ No safety problems in the new explanations.
 2. A lashing wrong option ("poles lashed to a fence") wasn't ruled out by the Learn cards; replaced with one they rule out (poles cut from live trees).
 3. Nonswimmer line now says the adult swimmer is skilled in that boat, per Safety Afloat.
 4. Two gag-like wrong options replaced with plain wrong ones.
+
+## Pass 8 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
+1. "Never in bear country" was a false absolute (Rocky Mountain NP allows a locked car). Now: a car only where the rules allow it; many bear-country parks, like Yosemite, don't.
+2. Added the CDC high-altitude boil time (three minutes high in the mountains) to the water card. Not tested; the one-minute answer stays.

@@ -33,7 +33,7 @@ is not available online, so where it couldn't be read, the newer national guidan
 ## Utilities, home plan and water (7d, 7e, 7f)
 - Gas leak: evacuate, no switches or flames, call from a safe place. SDG&E, Gas Leaks (undated; retrieved Nov 27, 2026). https://www.sdge.com/safety/gas-safety/gas-leaks
 - Downed lines and generators: SDG&E, Staying Safe With Electricity and Natural Gas (undated; retrieved Nov 27, 2026). https://www.sdge.com/sites/default/files/Staying%20Safe%20With%20Electricity%20and%20Natural%20Gas.pdf
-- Boil water: bring clear water to a rolling boil for 1 minute; boiling doesn't remove chemicals.
+- Boil water: bring clear water to a rolling boil for 1 minute (3 minutes above 6,500 feet); boiling doesn't remove chemicals.
   CDC, How to Make Water Safe in an Emergency (retrieved Nov 27, 2026). https://www.cdc.gov/water-emergency/about/ ; CDC Boil Water Advisory PSA. https://www.cdc.gov/natural-disasters/psa-toolkit/boil-water-advisory.html
 - Hidden water: hot-water tank (power or gas off first), pipes, ice cubes; not toilet bowls, radiators, waterbeds or pools.
   FEMA and Red Cross, Food and Water in an Emergency (FEMA 477, 2004; still FEMA's current guidance, retrieved Nov 27, 2026). https://www.fema.gov/pdf/library/f&web.pdf ; FEMA, Emergency water sources. https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water
@@ -41,6 +41,7 @@ is not available online, so where it couldn't be read, the newer national guidan
 ## Weather (5b, 5c, 5d)
 - No safe place outside in a thunderstorm; get to a substantial building or hard-topped vehicle; the lightning crouch is no longer recommended (so the app doesn't teach it).
   NWS, Lightning Safety Overview and Lightning Crouch (retrieved Nov 27, 2026; crouch dropped by NWS in 2008). https://www.weather.gov/safety/lightning-safety-overview ; https://www.weather.gov/safety/lightning-crouch
+- Food and trash in cars: rules differ by park (Rocky Mountain NP allows a locked car; Yosemite bans it after dark). NPS, retrieved Nov 27, 2026. https://www.nps.gov/romo/planyourvisit/food-storage-at-campgrounds-and-trailheads.htm ; https://www.nps.gov/yose/planyourvisit/bears.htm
 - Never walk into flood water; turn around. NWS, Turn Around Don't Drown, updated Sep 22, 2026. https://www.weather.gov/safety/flood-turn-around-dont-drown
 
 ## Aquatics (6b, 6e)

@@ -60,7 +60,7 @@ export const REQS = {
         "Never pour it on the ground or into water.",
       ] },
       { h: "At night", p: [
-        "Trash smells like food to an animal. Lock it in a bear box or hang it out of reach. A car only where the rules allow it, and never in bear country.",
+        "Trash smells like food to an animal. Lock it in a bear box or hang it out of reach. A car only where the rules allow it. Many bear-country parks, like Yosemite, don't.",
       ] },
     ],
   },
@@ -475,6 +475,7 @@ export const REQS = {
       { h: "Not sure it's safe? Boil it", p: [
         "Let it settle, or strain it through a clean cloth.",
         "Bring it to a rolling boil for one minute. Let it cool.",
+        "High in the mountains, boil it for three minutes.",
         "Boiling kills germs. It does not remove chemicals or fuel.",
       ] },
     ],
