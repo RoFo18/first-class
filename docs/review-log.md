@@ -20,3 +20,15 @@ Fixed:
 Pushed back:
 7. Photo questions for shear and diagonal lashings: every openly licensed Commons photo was a collage, a 3D render, lashed to a live tree, or not the right lashing. Recognition is taught with diagrams; the expected answer in requirements.md now says so.
 14 (part). Reviewer couldn't confirm toyon, black sage and poppy are common on the route. Recent research-grade iNaturalist records within 350 m of Coast Walk Trail: toyon 13, black sage 17, poppy 12 (docs/sources.md). Kept.
+
+## Pass 2 (Nov 27, 2026): NOT CLEAN, 10 findings, all fixed
+1. Torrey pine removed: rare in the wild, and the park trees are planted, which contradicted the app's own "planted doesn't count". Eleven plants remain.
+2. Photo ID questions added for lemonadeberry, black sage, buckwheat, poppy and fingertips, so every plant on the list is tested.
+3. Shear and diagonal lashings now have recognition questions using unlabeled diagrams.
+4. Weather match relabeled so rows can't swap: clouds = a storm is coming; thunder = lightning can reach you now.
+5. Learn now says picnic shelters, pavilions and tents don't count as lightning shelter.
+6. Smoke rescue reframed: in a real fire get out, call 911, tell firefighters; never go back in. The question no longer describes going in.
+7. CPR depth: "at least 2 inches" (AHA 2025).
+8. Removed a duplicate wrong option in the shock question.
+9. Clove hitch question no longer allows the bowline as arguably right.
+10. Plant walk keeps the Scout on the trail and back from the bluff edge; surfgrass only at a calm low tide, watching the waves.

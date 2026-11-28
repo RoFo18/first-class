@@ -218,12 +218,13 @@ export const REQS = {
     name: "Signs of dangerous weather",
     learn: [
       { h: "Clouds building tall and dark", p: [
-        "Danger: a thunderstorm. Lightning, hail, strong wind, heavy rain.",
+        "Danger: a thunderstorm is coming. Lightning, hail, strong wind, heavy rain.",
         "Do: get off high ground and out of the water. Head for a building or a hard-topped car.",
       ] },
       { h: "You hear thunder or see lightning", p: [
-        "Danger: lightning is close enough to hit you.",
+        "Danger: lightning can reach you now.",
         "Do: get to a building or hard-topped car now. Nowhere outside is safe.",
+        "Picnic shelters, pavilions and tents don't count. Only a closed building or a hard-topped car.",
         "No shelter? Get off peaks and ridges, away from lone trees and water, and spread the group out.",
       ] },
       { h: "A creek rises or turns muddy", p: [
@@ -364,7 +365,8 @@ export const REQS = {
     name: "Moving an injured person",
     learn: [
       { h: "Smoke-filled room", img: { src: "img/drag.svg" }, p: [
-        "Only if you can do it without becoming a second victim. Call 911 first.",
+        "In a real fire: get out, call 911, and tell firefighters where the person is. Never go back in.",
+        "Move someone yourself only if you're already next to them and can get both of you out.",
         "Smoke rises. The cleaner air is down low, so stay low.",
         "Alone: clothes drag. Grab their clothes at the shoulders, cradle the head on your arms, pull them headfirst. A blanket under them works too.",
         "With a partner: drag together, one at each shoulder, both staying low.",
@@ -393,7 +395,7 @@ export const REQS = {
         "Make sure the scene is safe.",
         "Tap and shout, and look for breathing.",
         "No response, and not breathing or only gasping? Call 911, phone on speaker, and send someone for an AED.",
-        "Push hard and fast in the center of the chest: about 2 inches deep, 100 to 120 a minute. Let the chest come all the way back up.",
+        "Push hard and fast in the center of the chest: at least 2 inches deep, 100 to 120 a minute. Let the chest come all the way back up.",
         "Trained: 30 pushes, then 2 breaths. Not trained: hands-only, nonstop.",
         "AED shows up? Turn it on and do what it says.",
         "Keep going until help takes over or the person starts breathing.",

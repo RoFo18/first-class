@@ -196,6 +196,11 @@ b += t(460, 90, "Arms straight", 26) + t(460, 126, "Hard and fast", 26, RED, bol
 D["cpr.svg"] = svg(600, 270, b)
 
 
+# Unlabeled copies for recognition questions
+import re as _re
+for k in ["shear.svg", "diagonal.svg"]:
+    D[k.replace(".svg", "-q.svg")] = _re.sub(r"<text[^>]*>[^<]*</text>|<line[^>]*stroke=\"#5B6570\" stroke-width=\"2\"[^>]*/>", "", D[k])
+
 for k, v in D.items():
     with open(os.path.join(OUT, k), "w") as f: f.write(v)
 print(len(D), "diagrams")

@@ -49,7 +49,7 @@ is not available online, so where it couldn't be read, the newer national guidan
 
 ## Native plants (5a, La Jolla)
 - Native status: iNaturalist establishment means for San Diego County (place 829), and the UC Natural Reserve System Scripps Coastal Reserve guide, https://nrs.ucsd.edu/reserves/scripps/guide.html
-- Common there now: research-grade iNaturalist observations since Jan 1, 2020 within 350 m of Coast Walk Trail and of Scripps Park, queried Nov 27, 2026. Lemonadeberry 74, California encelia 63, coastal goldenbush 55 (plus 50 at Scripps Park), Torrey pine 27, black sage 17, toyon 13, California buckwheat 13, bladderpod 13, California poppy 12, California sagebrush 11, surfgrass 6 (plus 9 below the Cove), fingertips 3 (plus 3 nearby).
+- Common there now: research-grade iNaturalist observations since Jan 1, 2020 within 350 m of Coast Walk Trail and of Scripps Park, queried Nov 27, 2026. Lemonadeberry 74, California encelia 63, coastal goldenbush 55 (plus 50 at Scripps Park), black sage 17, toyon 13, California buckwheat 13, bladderpod 13, California poppy 12, California sagebrush 11, surfgrass 6 (plus 9 below the Cove), fingertips 3 (plus 3 nearby).
 - Non-natives in the same area (left out on purpose): sea fig and crystalline ice plant, Perez's sea lavender, Bermuda buttercup, garden nasturtium, palms, century plant.
 
 ## Second Class mistakes checked

@@ -54,12 +54,16 @@ export const BANK = [
     a: "Clove hitch", w: ["Timber hitch", "Bowline", "Sheet bend"] },
   { r: "hitches", t: "mc", q: "You need to drag a log over to the fire ring. Which knot?",
     a: "Timber hitch", w: ["Clove hitch", "Bowline", "Sheet bend"] },
-  { r: "hitches", t: "mc", q: "You need to tie a rope to a fence post. Which knot?",
+  { r: "hitches", t: "mc", q: "You need to tie a rope to a pole and adjust it quickly. Which knot?",
     a: "Clove hitch", w: ["Timber hitch", "Bowline", "Sheet bend"] },
 
   // 3c Lashings
   { r: "lashings", t: "mc", q: "Which lashing is this?", img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Square_Lashing.jpg/960px-Square_Lashing.jpg", credit: "Photo: S.M.M. Musabbir Uddin, CC BY-SA 4.0, via Wikimedia Commons" },
     a: "Square lashing", w: ["Shear lashing", "Diagonal lashing", "Timber hitch"] },
+  { r: "lashings", t: "mc", q: "Which lashing is shown here?", img: { src: "img/shear-q.svg" },
+    a: "Shear lashing", w: ["Square lashing", "Diagonal lashing", "Clove hitch"] },
+  { r: "lashings", t: "mc", q: "Which lashing does this drawing show?", img: { src: "img/diagonal-q.svg" },
+    a: "Diagonal lashing", w: ["Square lashing", "Shear lashing", "Timber hitch"] },
   { r: "lashings", t: "match", q: "Match each job to its lashing.",
     pairs: [["Rungs of a ladder", "Square lashing"], ["Legs of an A-frame", "Shear lashing"], ["An X brace across a frame", "Diagonal lashing"]] },
   { r: "lashings", t: "mc", q: "Which knot starts a diagonal lashing?",
@@ -130,7 +134,7 @@ export const BANK = [
 
   // 5c Signs of dangerous weather
   { r: "signs", t: "match", q: "Match each sign to the danger it warns of.",
-    pairs: [["Tall, dark clouds building fast", "A thunderstorm"], ["You hear thunder", "Lightning close enough to hit you"], ["A creek turns muddy and rises", "A flash flood"]] },
+    pairs: [["Tall, dark clouds building fast", "A storm is coming"], ["You hear thunder", "Lightning can reach you now"], ["A creek turns muddy and rises", "A flash flood"]] },
   { r: "signs", t: "mc", q: "Clouds are stacking up tall and dark. What do you do?",
     a: "Get off high ground and out of the water",
     w: ["Climb up higher to get a better look at them", "Go for a quick swim before it rains", "Set up the tents right on the ridge top"] },
@@ -249,9 +253,9 @@ export const BANK = [
   { r: "transport", t: "mc", q: "With a partner, how do you carry someone with a sprained ankle?",
     a: "Two-person seat carry",
     w: ["Each grabs an ankle and pulls", "One carries, one walks ahead", "Take turns giving piggybacks"] },
-  { r: "transport", t: "mc", q: "Before you go into a smoky room for someone, what do you do?",
-    a: "Call 911 and make sure you won't get trapped",
-    w: ["Run straight in fast, without telling anyone else", "Take a deep breath of the smoke first", "Stop to grab your phone charger"] },
+  { r: "transport", t: "mc", q: "You're outside a burning house and a friend is still inside. What do you do?",
+    a: "Call 911 and tell firefighters where they are",
+    w: ["Run back in fast, without telling anyone else", "Take a deep breath and go in after them", "Wait by the door for them to come out"] },
 
   // 7c Heart attack and CPR
   { r: "heart", t: "order", q: "Put the start of CPR in order.",
@@ -287,7 +291,7 @@ export const BANK = [
     w: ["Throw a big pot of water on it to put it out", "Blow on it hard like a candle", "Cover it with a stack of paper"] },
   { r: "utilities", t: "mc", q: "Someone is being shocked by an appliance. What first?",
     a: "Cut the power before you touch them",
-    w: ["Pull them away with your bare hands", "Pour water on them to cool them off", "Push them off it with your bare hand"] },
+    w: ["Wait for it to stop on its own", "Pour water on them to cool them off", "Push them off it with your bare hand"] },
   { r: "utilities", t: "mc", q: "A power line is down across the driveway. What do you do?",
     a: "Stay far away and call 911",
     w: ["Move it aside with a dry stick", "Step right over it carefully", "Drive over it nice and slow"] },

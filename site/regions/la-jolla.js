@@ -10,10 +10,10 @@ export const REGION = {
     plants: [
       { h: "Get your ten on one walk", p: [
         "Start where Coast Walk Trail leaves the street called Coast Walk, off Torrey Pines Road.",
-        "Walk the trail along the bluff toward the Cove. Most of the shrubs below are right along it.",
-        "Come out at Scripps Park above the Cove for the Torrey pines, goldenbush and, in spring, poppies.",
-        "Go at low tide and look down on the rocks below the Cove for surfgrass.",
-        "Photograph each one as you go. Twelve to pick from, and you need ten.",
+        "Walk the trail toward the Cove. Most of the shrubs below are right along it. Look from the trail and stay back from the bluff edge.",
+        "Come out at Scripps Park above the Cove for more goldenbush and, in spring, poppies.",
+        "For surfgrass, go at a calm low tide, look down on the rocks below the Cove, and keep an eye on the waves.",
+        "Photograph each one as you go. Eleven to pick from, and you need ten.",
       ] },
       { h: "Lemonadeberry", img: { src: W("2/27", "Lemonadeberry2.jpg"), credit: "Photo: Oabjf34Q, CC BY-SA 3.0, via Wikimedia Commons" }, p: [
         "Look for: a big shrub with stiff, leathery, oval leaves and sticky reddish berries.",
@@ -21,11 +21,11 @@ export const REGION = {
       ] },
       { h: "California encelia", img: { src: W("d/d2", "Encelia_californica_178840166.jpg"), credit: "Photo: Millie Basden, CC BY 4.0, via Wikimedia Commons" }, p: [
         "Look for: a rounded bush with yellow daisy flowers that have a dark brown center.",
-        "Where: the sunny bluff edges of Coast Walk Trail.",
+        "Where: the sunny side of Coast Walk Trail, seen from the path.",
       ] },
       { h: "Coastal goldenbush", img: { src: W("f/f7", "Menzies_goldenbush%2C_Isocoma_menziesii_%2850146774447%29.jpg"), credit: "Photo: Peter D. Tillman, CC BY-SA 2.0, via Wikimedia Commons" }, p: [
         "Look for: a low, sprawling shrub with tight clusters of small yellow flower heads and no petals.",
-        "Where: Coast Walk Trail and the bluff edge at Scripps Park.",
+        "Where: Coast Walk Trail and the edges of Scripps Park.",
       ] },
       { h: "Black sage", img: { src: W("8/8b", "Salvia_mellifera_2a.jpg"), credit: "Photo: Consultaplantas, CC BY-SA 4.0, via Wikimedia Commons" }, p: [
         "Look for: a shrub with dark green, wrinkled leaves that smell strong when you brush them, and stacked balls of small pale flowers.",
@@ -49,15 +49,11 @@ export const REGION = {
       ] },
       { h: "California poppy", img: { src: W("e/e9", "Eschscholzia_californica_A74193120240831.jpg"), credit: "Photo: Rjcastillo, CC BY 4.0, via Wikimedia Commons" }, p: [
         "Look for: bright orange, cup-shaped flowers over lacy blue-green leaves.",
-        "Where: the bluff edge at Scripps Park and along the trail, mostly in spring.",
-      ] },
-      { h: "Torrey pine", img: { src: W("f/f6", "A_Torrey_Pine_Tree_%28Pinus_torreyana%29_at_Torrey_Pines_State_Natural_Reserve_Extension.jpg"), credit: "Photo: Stch2022, CC0, via Wikimedia Commons" }, p: [
-        "Look for: a pine with long needles in bunches of five and big, heavy cones.",
-        "Where: Scripps Park. Those were planted, but this pine is native to this stretch of coast, so it counts.",
+        "Where: the grassy edges of Scripps Park and along the trail, mostly in spring.",
       ] },
       { h: "Fingertips", img: { src: W("8/8d", "Dudleya_edulis_2.jpg"), credit: "Photo: Stan Shebs, CC BY-SA 3.0, via Wikimedia Commons" }, p: [
         "Look for: a small succulent with pale green, finger-shaped leaves growing out of rock.",
-        "Where: rock faces along the bluff.",
+        "Where: rock faces along the trail.",
       ] },
       { h: "Surfgrass", img: { src: W("d/d3", "Phyllospadix_torreyi.jpg"), credit: "Photo: emcaselli, CC0, via Wikimedia Commons" }, p: [
         "Look for: long, bright green, grass-like strands draped over rocks at low tide. It's a flowering plant, not seaweed.",
@@ -83,7 +79,7 @@ export const REGION = {
     { r: "plants", t: "mc", q: "Which native plant is this one?",
       img: { src: W("1/19", "Heteromeles_shrub_at_rest_stop.jpg"), credit: "Photo: SnowyZeko, CC BY-SA 4.0, via Wikimedia Commons" },
       a: "Toyon", w: ["Lemonadeberry", "Black sage", "California buckwheat"] },
-    { r: "plants", t: "mc", q: "You find this on the rocks below the Cove at low tide. What is it?",
+    { r: "plants", t: "mc", q: "You spot this on the rocks below the Cove at low tide. What is it?",
       img: { src: W("5/52", "Tectura_palacea_3.jpg"), credit: "Photo: Jerry Kirkhart, CC BY 2.0, via Wikimedia Commons" },
       a: "Surfgrass", w: ["California sagebrush", "Fingertips", "Coastal goldenbush"] },
     { r: "plants", t: "mc", q: "Name this native shrub.",
@@ -95,6 +91,21 @@ export const REGION = {
     { r: "plants", t: "mc", q: "Which native shrub has these leaves?",
       img: { src: W("f/fc", "Artemisia_californica_kz07.jpg"), credit: "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons" },
       a: "California sagebrush", w: ["California buckwheat", "Black sage", "Fingertips"] },
+    { r: "plants", t: "mc", q: "Which native shrub is growing here?",
+      img: { src: W("9/95", "Rhus_integrifolia_kz01.jpg"), credit: "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons" },
+      a: "Lemonadeberry", w: ["California sagebrush", "Fingertips", "California poppy"] },
+    { r: "plants", t: "mc", q: "Which native plant has these flowers?",
+      img: { src: W("4/4c", "Black_Sage_%28Salvia_mellifera%29_%282322427355%29.jpg"), credit: "Photo: Jerry Kirkhart, CC BY 2.0, via Wikimedia Commons" },
+      a: "Black sage", w: ["Bladderpod", "California encelia", "Toyon"] },
+    { r: "plants", t: "mc", q: "Which native shrub is in bloom here?",
+      img: { src: W("f/f6", "Eriogonum_fasciculatum_341523584.jpg"), credit: "Photo: z3lvs, CC0, via Wikimedia Commons" },
+      a: "California buckwheat", w: ["Coastal goldenbush", "Lemonadeberry", "Surfgrass"] },
+    { r: "plants", t: "mc", q: "What are these orange flowers?",
+      img: { src: W("9/9e", "California_Poppies_blossom_-_Antelope_Valley_California_Poppy_Reserve5.jpg"), credit: "Photo: Tracie Hall, CC BY-SA 2.0, via Wikimedia Commons" },
+      a: "California poppy", w: ["California encelia", "Bladderpod", "Coastal goldenbush"] },
+    { r: "plants", t: "mc", q: "This grows out of the rock along the trail. What is it?",
+      img: { src: W("a/ac", "Dudleya_edulis_42367424.jpg"), credit: "Photo: Millie Basden, CC BY 4.0, via Wikimedia Commons" },
+      a: "Fingertips", w: ["Surfgrass", "California sagebrush", "Black sage"] },
     { r: "plants", t: "mc", q: "Which one of these does NOT count as native?",
       a: "Ice plant", w: ["Lemonadeberry", "Toyon", "Coastal goldenbush"] },
     { r: "plants", t: "mc", q: "Purple sea lavender covers part of the bluff. Does it count?",

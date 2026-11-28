@@ -1,7 +1,7 @@
 // Offline-first service worker: precache everything on install.
 const CACHE = "firstclass-v1";
 const FILES = [
-  "./", "./index.html", "./styles.css", "./app.js", "./learn.js", "./bank.js", "./content.js", "./regions/la-jolla.js", "./engine.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-180.png", "./fonts/atkinson-hyperlegible-latin-400-normal.woff2", "./fonts/atkinson-hyperlegible-latin-700-normal.woff2", "./fonts/marcellus-latin-400-normal.woff2", "./img/ankle.svg", "./img/canoe.svg", "./img/clove.svg", "./img/cpr.svg", "./img/diagonal.svg", "./img/drag.svg", "./img/head.svg", "./img/height.svg", "./img/linerescue.svg", "./img/paddle.svg", "./img/shear.svg", "./img/sling.svg", "./img/square.svg", "./img/timber.svg", "./img/width.svg",
+  "./", "./index.html", "./styles.css", "./app.js", "./learn.js", "./bank.js", "./content.js", "./regions/la-jolla.js", "./engine.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-180.png", "./fonts/atkinson-hyperlegible-latin-400-normal.woff2", "./fonts/atkinson-hyperlegible-latin-700-normal.woff2", "./fonts/marcellus-latin-400-normal.woff2", "./img/ankle.svg", "./img/canoe.svg", "./img/clove.svg", "./img/cpr.svg", "./img/diagonal.svg", "./img/drag.svg", "./img/head.svg", "./img/height.svg", "./img/linerescue.svg", "./img/paddle.svg", "./img/shear.svg", "./img/shear-q.svg", "./img/diagonal-q.svg", "./img/sling.svg", "./img/square.svg", "./img/timber.svg", "./img/width.svg",
 ];
 
 self.addEventListener("install", (e) => {

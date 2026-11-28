@@ -69,7 +69,7 @@ Expected at sign-off (tying is learned hands-on):
 - Diagonal: poles that cross at an angle or spring apart, like an X brace. Starts with a timber hitch around both poles.
 - Shear: poles side by side, spread into an A-frame or shear legs. Starts and ends with a clove hitch.
 - Wraps go around the poles; fraps go between the poles and tighten the wraps.
-- Recognize each by its shape: square from a photo; shear and diagonal from diagrams, because Wikimedia Commons has no usable openly licensed photo of either (checked Nov 27, 2026).
+- Recognize each by its shape: square from a photo; shear and diagonal from unlabeled diagrams, because Wikimedia Commons has no usable openly licensed photo of either (checked Nov 27, 2026).
 
 ### 3d. OUT
 Use lashings to make a useful camp gadget or structure.
@@ -168,7 +168,7 @@ Expected:
 ### 7b. KEPT [transport]
 By yourself and with a partner, show how to: Transport a person from a smoke-filled room. Transport for at least 25 yards a person with a sprained ankle.
 Expected:
-- Smoke: only if you can do it without becoming a second victim; call 911; stay low under the smoke. Alone: clothes drag or blanket drag, headfirst. With a partner: drag together, one at each shoulder, staying low.
+- Smoke: in a real fire, get out, call 911 and tell firefighters where the person is; never go back in; move someone only if already beside them and both can get out; stay low under the smoke. Alone: clothes drag or blanket drag, headfirst. With a partner: drag together, one at each shoulder, staying low.
 - Sprained ankle: alone, walking assist; with a partner, two-person seat carry.
 
 ### 7c. KEPT [heart]
