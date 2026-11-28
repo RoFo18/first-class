@@ -66,3 +66,7 @@ No safety problems in the new explanations.
 2. Hidden water: ice only if made before the water went bad; shut off the main valve first if officials say town water may be dirty (CDC).
 3-5. Three wrong options that were arguably right replaced ("under the chin", "airplane mode", "ask a friend who went").
 6. Seat-change question no longer frames it as routine in the middle of the lake.
+
+## Pass 10 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
+1. Clothes-drag question now says you're already right beside the person, matching "never go back in."
+2. Boiling question reworded to "What can boiling NOT make safe?" (boiling kills germs, it doesn't remove them) with distinct wrong options.
