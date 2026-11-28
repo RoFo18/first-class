@@ -70,3 +70,7 @@ No safety problems in the new explanations.
 ## Pass 10 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
 1. Clothes-drag question now says you're already right beside the person, matching "never go back in."
 2. Boiling question reworded to "What can boiling NOT make safe?" (boiling kills germs, it doesn't remove them) with distinct wrong options.
+
+## Pass 11 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
+1. Untrained-CPR answer now includes calling 911 first (AHA Hands-Only CPR is two steps).
+2. Take-down question now states the site says nothing can stay, so "leave it for the next patrol" is clearly wrong; explanation fixed.
