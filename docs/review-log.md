@@ -46,3 +46,7 @@ No material findings. Took the reviewer's optional one-line safety addition: vie
 2. Leaf question said a fallen leaf "fits Leave No Trace," which conflicts with Leave What You Find; stem now says it leaves the plant growing.
 3. "Whoever" and "The paddler" read as throwaway options; replaced with serious wrong ones.
 No safety problems in the new explanations.
+
+## Pass 6 (Nov 27, 2026): NOT CLEAN, 2 small findings, all fixed
+1. "Counts as two kinds" was a joke option; replaced with a plausible wrong answer.
+2. Four wrong options carried false reasons that could stick ("thunder is only noise", "the CO alarm is probably wrong", "forecasts are wrong half the time", "GPS never fails"). Kept the wrong action, dropped the false reason. Fixed two more of the same kind found on a follow-up scan.

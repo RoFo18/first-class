@@ -110,7 +110,7 @@ export const REGION = {
       a: "Ice plant", w: ["Lemonadeberry", "Toyon", "Coastal goldenbush"] },
     { r: "plants", t: "mc", q: "Purple sea lavender covers part of the bluff. Does it count?", x: "Common doesn't mean native. Sea lavender was brought in.",
       a: "No. It was brought in",
-      w: ["Yes. It grows wild there now", "Yes, but only while it's blooming", "Yes, and it counts as two kinds"] },
+      w: ["Yes. It grows wild there now", "Yes, but only while it's blooming", "Yes. Anything growing wild on the bluff counts"] },
     { r: "extreme", t: "mc", q: "Santa Ana winds are blowing and there's a Red Flag Warning for your campout. Biggest danger?", x: "Santa Anas are hot, dry and gusty. The danger is wildfire.",
       a: "Wildfire", w: ["Snowstorm", "Hail", "Fog"] },
     { r: "extreme", t: "mc", q: "After a week of winter rain, what's the danger along the coastal bluffs?", x: "Soaked bluffs can collapse. Stay back from the edge.",

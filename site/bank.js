@@ -11,7 +11,7 @@ export const BANK = [
     w: ["Too many tents set up close together", "Campfires that burned late into the night", "Hikers staying on the marked trails"] },
   { r: "impacts", t: "mc", q: "Your patrol is one small group. Why do its impacts still matter?", x: "One footprint is nothing. Thousands of campers a year is a lot of footprints.",
     a: "Lots of groups use the same places, so it adds up",
-    w: ["Rangers write a ticket for every single footprint", "One trampled plant can never grow back anywhere", "Your patrol is the only group that ever goes there"] },
+    w: ["Rangers write a ticket for every single footprint", "It doesn't matter if the leader says it's fine", "Your patrol is the only group that ever goes there"] },
   { r: "impacts", t: "mc", q: "What are the Outdoor Code and Leave No Trace protecting?", x: "They keep land, water and wildlife healthy, and the place good for the next group.",
     a: "The land, water, wildlife and the next group's visit",
     w: ["Your patrol's spot at the very front of the trail line", "The fastest possible route to the campsite", "Your gear from getting muddy on the trip"] },
@@ -102,7 +102,7 @@ export const BANK = [
     w: ["Turn on airplane mode at the house first", "Delete your other apps to save space", "Charge it once you reach the trailhead"] },
   { r: "gps", t: "mc", q: "What do you carry along with the GPS?", x: "Batteries die. A map and compass don't.",
     a: "A map and compass, in case the battery dies",
-    w: ["A spare charging cord, a snack and nothing else", "A printed photo of the trailhead sign", "Nothing extra, since GPS never fails"] },
+    w: ["A spare charging cord, a snack and nothing else", "A printed photo of the trailhead sign", "Nothing extra beyond the GPS itself"] },
   { r: "gps", t: "mc", q: "You've saved your destination. How do you get there?", x: "Go To or Navigate shows direction and distance. Follow it and check it often.",
     a: "Choose Go To, then follow the arrow",
     w: ["Walk around until the map dot turns green", "Wait for it to pick the route by itself", "Wait for it to beep at every turn"] },
@@ -127,7 +127,7 @@ export const BANK = [
     w: ["So you can skip packing the rain gear", "To reserve a campsite online", "To find the best spot for photos"] },
   { r: "forecast", t: "mc", q: "The forecast says thunderstorms after 1 p.m. on your peak hike. Best plan?", x: "Use the forecast to set your timing: be off high ground before the storms.",
     a: "Start early and be off the peak before then",
-    w: ["Start at 1 so you see the storm come in", "Go anyway, since forecasts are wrong half the time", "Bring an umbrella and wait on the summit"] },
+    w: ["Start at 1 so you see the storm come in", "Go anyway and keep the same start time", "Bring an umbrella and wait on the summit"] },
 
   // 5c Signs of dangerous weather
   { r: "signs", t: "match", q: "Match each sign to the danger it warns of.", x: "Building clouds mean a storm is coming. Thunder means lightning can already reach you. A muddy, rising creek means a flash flood.",
@@ -168,10 +168,10 @@ export const BANK = [
     w: ["Alone, as long as they stay near shore", "Anywhere, as long as they hold onto a paddle", "In their own kayak, at the very back of the group"] },
   { r: "afloat", t: "mc", q: "Where does the float plan go before the trip?", x: "Someone at home needs to know where you went and when to expect you back.",
     a: "To someone at home who knows when to expect you",
-    w: ["In the bottom of your dry bag, under the snacks", "In the trash once everyone is out on the water", "Nowhere, since float plans are only for big boats"] },
+    w: ["In the bottom of your dry bag, under the snacks", "In the trash once everyone is out on the water", "To your buddy in the other canoe"] },
   { r: "afloat", t: "mc", q: "You're paddling and hear thunder. What do you do?", x: "Part of the plan: get off the water when the weather turns.",
     a: "Head for shore and get off the water",
-    w: ["Paddle out to the middle of the lake fast", "Keep going, since thunder is only noise", "Stand up in the boat to see the storm"] },
+    w: ["Paddle out to the middle of the lake fast", "Keep paddling to finish the route", "Stand up in the boat to see the storm"] },
   { r: "afloat", t: "mc", q: "What does the buddy system mean on the water?", x: "Every person has a buddy, and every boat has a buddy boat.",
     a: "Every person has a buddy, and every boat a buddy boat",
     w: ["You can paddle wherever your best friend decides to go", "Two buddies take turns wearing one shared life jacket", "Only the adults on the trip need to have a buddy"] },
@@ -297,7 +297,7 @@ export const BANK = [
     w: ["Unplug things while standing in it", "Mop it all up first, valve later", "Turn on more faucets to drain it"] },
   { r: "utilities", t: "mc", q: "The carbon monoxide alarm goes off. What do you do?", x: "Everyone outside first, then call 911.",
     a: "Everyone outside, then call 911 from there",
-    w: ["Open a window and go back to bed", "Unplug the alarm. It's probably wrong", "Silence it and keep watching TV"] },
+    w: ["Open a window and go back to bed", "Open a window and stay inside", "Silence it and keep watching TV"] },
 
   // 7e Home emergency plan
   { r: "plan", t: "mc", q: "In your fire plan, how many ways out should each room have?", x: "Two ways out, in case one is blocked.",
