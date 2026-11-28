@@ -50,3 +50,9 @@ No safety problems in the new explanations.
 ## Pass 6 (Nov 27, 2026): NOT CLEAN, 2 small findings, all fixed
 1. "Counts as two kinds" was a joke option; replaced with a plausible wrong answer.
 2. Four wrong options carried false reasons that could stick ("thunder is only noise", "the CO alarm is probably wrong", "forecasts are wrong half the time", "GPS never fails"). Kept the wrong action, dropped the false reason. Fixed two more of the same kind found on a follow-up scan.
+
+## Pass 7 (Nov 27, 2026): NOT CLEAN, 4 findings, all fixed
+1. Trash at night: a car isn't safe storage in bear country (NPS). Learn and expected answer now say bear box or hang it; a car only where rules allow, never in bear country.
+2. A lashing wrong option ("poles lashed to a fence") wasn't ruled out by the Learn cards; replaced with one they rule out (poles cut from live trees).
+3. Nonswimmer line now says the adult swimmer is skilled in that boat, per Safety Afloat.
+4. Two gag-like wrong options replaced with plain wrong ones.

@@ -60,7 +60,7 @@ export const REQS = {
         "Never pour it on the ground or into water.",
       ] },
       { h: "At night", p: [
-        "Trash smells like food to an animal. Lock it in a bear box or car, or hang it, out of reach.",
+        "Trash smells like food to an animal. Lock it in a bear box or hang it out of reach. A car only where the rules allow it, and never in bear country.",
       ] },
     ],
   },
@@ -265,7 +265,7 @@ export const REQS = {
       { h: "The precautions", p: [
         "Supervision: a trained adult in charge.",
         "Health: everyone has a health form on file.",
-        "Swimming ability: nonswimmers only ride in a two-person or bigger boat on calm water, with an adult swimmer.",
+        "Swimming ability: nonswimmers only ride in a two-person or bigger boat on calm water, with an adult swimmer skilled in that boat as their buddy.",
         "Life jackets: everyone wears a Coast Guard-approved one, fitted and buckled, the whole time.",
         "Buddy system: every person has a buddy, and every boat a buddy boat.",
         "Skills: you can handle the boat before the trip.",

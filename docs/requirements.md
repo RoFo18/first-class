@@ -45,7 +45,7 @@ Expected at sign-off:
 - Cans and plastic containers: rinse, crush, pack out (recycle at home or where the site provides it).
 - Waste water: strain out food bits into the trash, then scatter the water well away from camp, trails and any lake or stream.
 - Grease: let it harden and pack it out.
-- Store trash at night like food: in a bear box or locked car, or hung, out of reach of animals.
+- Store trash at night like food: in a bear box or hung out of reach of animals (a locked car only where the rules allow it, never in bear country).
 
 ## Tools
 
@@ -132,7 +132,7 @@ Successfully complete the Scouting America swimmer test.
 ### 6b. KEPT [afloat]
 Tell what precautions must be taken for a safe trip afloat.
 Expected (Safety Afloat; order not required):
-- Qualified adult supervision; a health history for everyone; swimming ability (nonswimmers only in a two-person or bigger boat on calm water with an adult swimmer); a properly fitted, Coast Guard-approved life jacket worn by everyone; the buddy system; skill to handle the craft; a plan (float plan, check weather, come ashore when it turns); good equipment; follow the rules.
+- Qualified adult supervision; a health history for everyone; swimming ability (nonswimmers only in a two-person or bigger boat on calm water with an adult swimmer skilled in that boat as their buddy); a properly fitted, Coast Guard-approved life jacket worn by everyone; the buddy system; skill to handle the craft; a plan (float plan, check weather, come ashore when it turns); good equipment; follow the rules.
 
 ### 6c. KEPT [boatparts]
 Identify the basic parts of a canoe, kayak, or other boat. Identify the parts of a paddle or an oar.
