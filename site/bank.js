@@ -114,7 +114,7 @@ export const BANK = [
   { r: "plants", t: "mc", q: "Which counts as evidence for this requirement?", x: "The requirement allows photos you took yourself, not someone else's.",
     a: "A photo you took of the plant",
     w: ["A photo you found online somewhere", "A plant listed in a field guide", "A seed packet from a garden store"] },
-  { r: "plants", t: "mc", q: "You want to show your leader a leaf. Which way fits the requirement and Leave No Trace?", x: "Fallen leaves count, and the plant stays growing.",
+  { r: "plants", t: "mc", q: "You want to show your leader a leaf. Which way fits the requirement and leaves the plant growing?", x: "Fallen leaves count, and the plant stays growing.",
     a: "Pick up a fallen leaf",
     w: ["Snap off a whole branch", "Pull up the whole plant", "Peel some bark off the trunk"] },
 
@@ -176,7 +176,7 @@ export const BANK = [
     a: "Every person has a buddy, and every boat a buddy boat",
     w: ["You can paddle wherever your best friend decides to go", "Two buddies take turns wearing one shared life jacket", "Only the adults on the trip need to have a buddy"] },
   { r: "afloat", t: "mc", q: "Who has to be in charge of a trip afloat?", x: "Safety Afloat starts with a trained adult in charge.",
-    a: "A trained adult", w: ["The oldest Scout", "The paddler", "Whoever"] },
+    a: "A trained adult", w: ["The oldest Scout", "Any Scout who can swim", "The Scout who paddles most"] },
 
   // 6c Canoe and paddle parts
   { r: "boatparts", t: "match", q: "Match each canoe part to what it is.", x: "Bow is the front, stern the back, gunwales the top edges, thwarts the bars across.",
@@ -321,7 +321,7 @@ export const BANK = [
     w: ["It's printed and filed away", "Only the adults in the house know it", "It's locked away in a safe"] },
   { r: "plan", t: "mc", q: "What belongs in the water outage part of your plan?", x: "Keep drinking water stored, and know where the main shutoff is.",
     a: "Stored drinking water",
-    w: ["Paper plates and cups", "A full swimming pool to drink from", "Nothing at all"] },
+    w: ["A full gas can for the car", "A full swimming pool to drink from", "Nothing at all"] },
 
   // 7f Safe water
   { r: "water", t: "mc", q: "What does potable water mean?", x: "Potable means safe to drink.",

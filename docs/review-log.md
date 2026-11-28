@@ -40,3 +40,9 @@ Pushed back:
 
 ## Pass 4 (Nov 27, 2026): CLEAN
 No material findings. Took the reviewer's optional one-line safety addition: view surfgrass from the Cove walkway and stay off Point La Jolla, which the City has closed (https://sandiego.gov/park-and-recreation/point-lajolla).
+
+## Pass 5 (Nov 27, 2026), after adding explanations and replacing joke options: NOT CLEAN, 3 small findings, all fixed
+1. "Paper plates and cups" was arguably right for a water outage (Ready.gov kit list); replaced.
+2. Leaf question said a fallen leaf "fits Leave No Trace," which conflicts with Leave What You Find; stem now says it leaves the plant growing.
+3. "Whoever" and "The paddler" read as throwaway options; replaced with serious wrong ones.
+No safety problems in the new explanations.
