@@ -45,7 +45,7 @@ Expected at sign-off:
 - Cans and plastic containers: rinse, crush, pack out (recycle at home or where the site provides it).
 - Waste water: strain out food bits into the trash, then scatter the water well away from camp, trails and any lake or stream.
 - Grease: let it harden and pack it out.
-- Store trash at night the way you store food, out of reach of animals.
+- Store trash at night like food: in a bear box or locked car, or hung, out of reach of animals.
 
 ## Tools
 
@@ -69,7 +69,7 @@ Expected at sign-off (tying is learned hands-on):
 - Diagonal: poles that cross at an angle or spring apart, like an X brace. Starts with a timber hitch around both poles.
 - Shear: poles side by side, spread into an A-frame or shear legs. Starts and ends with a clove hitch.
 - Wraps go around the poles; fraps go between the poles and tighten the wraps.
-- Recognize each in a photo.
+- Recognize each by its shape: square from a photo; shear and diagonal from diagrams, because Wikimedia Commons has no usable openly licensed photo of either (checked Nov 27, 2026).
 
 ### 3d. OUT
 Use lashings to make a useful camp gadget or structure.
@@ -131,7 +131,7 @@ Successfully complete the Scouting America swimmer test.
 ### 6b. KEPT [afloat]
 Tell what precautions must be taken for a safe trip afloat.
 Expected (Safety Afloat; order not required):
-- Qualified adult supervision; a health history for everyone; swimming ability (nonswimmers only in limited craft and conditions); a properly fitted, Coast Guard-approved life jacket worn by everyone; the buddy system; skill to handle the craft; a plan (float plan, check weather, come ashore when it turns); good equipment; follow the rules.
+- Qualified adult supervision; a health history for everyone; swimming ability (nonswimmers only in a two-person or bigger boat on calm water with an adult swimmer); a properly fitted, Coast Guard-approved life jacket worn by everyone; the buddy system; skill to handle the craft; a plan (float plan, check weather, come ashore when it turns); good equipment; follow the rules.
 
 ### 6c. KEPT [boatparts]
 Identify the basic parts of a canoe, kayak, or other boat. Identify the parts of a paddle or an oar.
@@ -175,7 +175,7 @@ Expected:
 Tell the five most common signals of a heart attack. Explain the steps (procedures) in cardiopulmonary resuscitation (CPR).
 Expected:
 - Five signals: chest discomfort; discomfort in an arm, back, neck, jaw or stomach; shortness of breath; cold sweat; nausea or lightheadedness. Call 911 right away.
-- CPR: scene safe; check responsiveness; call 911 and get an AED; check breathing; push hard and fast in the center of the chest; trained rescuers give 30 compressions and 2 breaths, untrained give hands-only; use the AED when it arrives; keep going until help takes over. After a drowning, trained rescuers give breaths too.
+- CPR: scene safe; check responsiveness and breathing; call 911 and get an AED; push hard and fast in the center of the chest; trained rescuers give 30 compressions and 2 breaths, untrained give hands-only; use the AED when it arrives; keep going until help takes over. After a drowning, trained rescuers give breaths too.
 
 ### 7d. KEPT [utilities]
 Tell what utility services exist in your home or meeting place. Describe potential hazards associated with these utilities and tell how to respond in emergency situations.
@@ -189,7 +189,7 @@ Develop an emergency action plan for your home that includes what to do in case 
 Expected:
 - Fire: smoke alarms, two ways out of each room, a meeting spot outside, get out and stay out, call 911 from outside.
 - Storm: know the safe room, follow evacuation orders, keep an emergency kit.
-- Power outage: flashlights, not candles; keep the fridge closed; generators outdoors only.
+- Power outage: flashlights, not candles; keep the fridge closed; generators outdoors, far from doors, windows and vents.
 - Water outage: stored drinking water; know the main shutoff.
 - Everyone knows the plan and the family has practiced it.
 
@@ -197,7 +197,7 @@ Expected:
 Explain how to obtain potable water in an emergency.
 Expected:
 - Potable means safe to drink. Use stored or bottled water first.
-- Safe sources inside the house: water heater tank, ice cubes, water in the pipes. Not pools, toilet bowls or waterbeds.
+- Safe sources inside the house: water heater tank (turn off its power or gas first), ice cubes, water in the pipes. Not pools, toilet bowls or waterbeds.
 - Unsure water: let it settle or strain it through cloth, then bring it to a rolling boil for one minute. Boiling does not remove chemicals or fuel.
 
 ## Fitness

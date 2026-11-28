@@ -17,7 +17,7 @@ export const REGION = {
       ] },
       { h: "Lemonadeberry", img: { src: W("2/27", "Lemonadeberry2.jpg"), credit: "Photo: Oabjf34Q, CC BY-SA 3.0, via Wikimedia Commons" }, p: [
         "Look for: a big shrub with stiff, leathery, oval leaves and sticky reddish berries.",
-        "Where: all along Coast Walk Trail. The most common shrub on the walk.",
+        "Where: all along Coast Walk Trail.",
       ] },
       { h: "California encelia", img: { src: W("d/d2", "Encelia_californica_178840166.jpg"), credit: "Photo: Millie Basden, CC BY 4.0, via Wikimedia Commons" }, p: [
         "Look for: a rounded bush with yellow daisy flowers that have a dark brown center.",
@@ -95,7 +95,7 @@ export const REGION = {
     { r: "plants", t: "mc", q: "Which native shrub has these leaves?",
       img: { src: W("f/fc", "Artemisia_californica_kz07.jpg"), credit: "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons" },
       a: "California sagebrush", w: ["California buckwheat", "Black sage", "Fingertips"] },
-    { r: "plants", t: "mc", q: "All four are common near the Cove. Which one does NOT count as native?",
+    { r: "plants", t: "mc", q: "Which one of these does NOT count as native?",
       a: "Ice plant", w: ["Lemonadeberry", "Toyon", "Coastal goldenbush"] },
     { r: "plants", t: "mc", q: "Purple sea lavender covers part of the bluff. Does it count?",
       a: "No. It was brought in",

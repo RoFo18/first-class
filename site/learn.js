@@ -60,7 +60,7 @@ export const REQS = {
         "Never pour it on the ground or into water.",
       ] },
       { h: "At night", p: [
-        "Trash smells like food to an animal. Store it the way you store your food.",
+        "Trash smells like food to an animal. Lock it in a bear box or car, or hang it, out of reach.",
       ] },
     ],
   },
@@ -152,7 +152,7 @@ export const REQS = {
       { h: "Measure width: the compass method", img: { src: "img/width.svg" }, p: [
         "Stand on one side, straight across from a landmark on the far side.",
         "Take a bearing to it.",
-        "Walk along your side until the bearing to that landmark has changed by 45 degrees.",
+        "Walk at a right angle to that bearing until the bearing to the landmark has changed by 45 degrees.",
         "How far you walked is the width.",
       ] },
     ],
@@ -211,9 +211,6 @@ export const REQS = {
         "It tells you when to go, and which way.",
         "It tells you when to change the plan or cancel. Weather doesn't care about your plans.",
       ] },
-      { h: "Check it twice", p: [
-        "When you plan, and again right before you leave. Then keep an eye on the sky.",
-      ] },
     ],
   },
 
@@ -267,8 +264,8 @@ export const REQS = {
       { h: "The precautions", p: [
         "Supervision: a trained adult in charge.",
         "Health: everyone has a health form on file.",
-        "Swimming ability: nonswimmers only go with a swimmer, in calm water.",
-        "Life jackets: everyone wears one, fitted and buckled, the whole time.",
+        "Swimming ability: nonswimmers only ride in a two-person or bigger boat on calm water, with an adult swimmer.",
+        "Life jackets: everyone wears a Coast Guard-approved one, fitted and buckled, the whole time.",
         "Buddy system: every person has a buddy, and every boat a buddy boat.",
         "Skills: you can handle the boat before the trip.",
         "Plan: a float plan left with someone, the weather checked, and off the water when it turns.",
@@ -391,13 +388,11 @@ export const REQS = {
       ] },
       { h: "If you see them", p: [
         "Call 911 right away. Don't wait to see if it passes.",
-        "Have the person stop and rest.",
       ] },
       { h: "CPR steps", img: { src: "img/cpr.svg" }, p: [
         "Make sure the scene is safe.",
-        "Tap and shout. No response?",
-        "Call 911, phone on speaker, and send someone for an AED.",
-        "Check breathing. Not breathing, or only gasping? Start CPR.",
+        "Tap and shout, and look for breathing.",
+        "No response, and not breathing or only gasping? Call 911, phone on speaker, and send someone for an AED.",
         "Push hard and fast in the center of the chest: about 2 inches deep, 100 to 120 a minute. Let the chest come all the way back up.",
         "Trained: 30 pushes, then 2 breaths. Not trained: hands-only, nonstop.",
         "AED shows up? Turn it on and do what it says.",
@@ -424,7 +419,7 @@ export const REQS = {
       { h: "Electricity", p: [
         "Hazards: shock, electrical fires, downed power lines.",
         "Electrical fire: no water on it. Get out and call 911.",
-        "Someone being shocked: don't touch them. Cut the power first.",
+        "Someone being shocked: don't touch them. Cut the power first, at the switch or the breaker.",
         "Downed line: stay far away, assume it's live, call 911.",
       ] },
       { h: "Water", p: [
@@ -451,7 +446,7 @@ export const REQS = {
       { h: "Power outage", p: [
         "Flashlights, not candles.",
         "Keep the fridge and freezer closed.",
-        "Generators and camp stoves stay outdoors. Indoors they make carbon monoxide.",
+        "Generators and camp stoves stay outdoors, far from doors, windows and vents. Indoors they make carbon monoxide.",
       ] },
       { h: "Water outage", p: [
         "Keep drinking water stored.",

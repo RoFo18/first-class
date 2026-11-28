@@ -33,13 +33,13 @@ export const BANK = [
     a: "Let it harden, then pack it out",
     w: ["Pour it on the ground behind camp", "Pour it slowly into the creek nearby", "Leave it to burn in the fire ring"] },
   { r: "garbage", t: "mc", q: "At night, where does the trash bag go?",
-    a: "Stored the same way the food is stored",
+    a: "Locked up or hung, out of animals' reach",
     w: ["Inside your tent, right next to you", "Open on the ground by the fire ring", "Hanging from your tent's door zipper"] },
 
   // 3a When to use lashings
   { r: "lashwhen", t: "mc", q: "Which is a good time to use lashings?",
     a: "Building a camp table where the site allows it",
-    w: ["Building a tall tower where structures are banned", "Lashing a shelf tight around a living tree", "Making poles by cutting down live saplings"] },
+    w: ["Building a tall tower where structures are banned", "Lashing a shelf tight around a living tree", "Tying your patrol flag to a stop sign"] },
   { r: "lashwhen", t: "mc", q: "Which is a reason NOT to build a lashed gadget?",
     a: "You'd have to cut live trees for the poles",
     w: ["You brought your own poles from home", "The camp allows gadgets at every site", "It keeps your patrol's gear off the ground"] },
@@ -84,7 +84,7 @@ export const BANK = [
   { r: "orienteering", t: "order", q: "Put these in order to measure a tree's height with a stick.",
     steps: ["Hold the stick up so it covers the tree, bottom to top", "Turn the stick sideways, bottom still on the tree's base", "Buddy walks to where the stick's tip lands", "Measure from the tree to your buddy"] },
   { r: "orienteering", t: "order", q: "Put these in order to measure how wide a river is.",
-    steps: ["Stand across from a landmark on the far side", "Take a bearing to it", "Walk along your side until the bearing changes 45 degrees", "Measure how far you walked"] },
+    steps: ["Stand across from a landmark on the far side", "Take a bearing to it", "Walk at a right angle until the bearing changes 45 degrees", "Measure how far you walked"] },
 
   // 4b GPS
   { r: "gps", t: "mc", q: "Your GPS can't find where you are inside a building. Fix?",
@@ -127,9 +127,6 @@ export const BANK = [
   { r: "forecast", t: "mc", q: "The forecast says thunderstorms after 1 p.m. on your peak hike. Best plan?",
     a: "Start early and be off the peak before then",
     w: ["Start at 1 so you see the storm come in", "Go anyway, since forecasts are wrong half the time", "Bring an umbrella and wait on the summit"] },
-  { r: "forecast", t: "mc", q: "You checked the forecast last week. What now?",
-    a: "Check it again right before you leave",
-    w: ["Nothing. A forecast won't change", "Check it again once you get home", "Only check it if it's raining"] },
 
   // 5c Signs of dangerous weather
   { r: "signs", t: "match", q: "Match each sign to the danger it warns of.",
@@ -163,11 +160,11 @@ export const BANK = [
 
   // 6b Safety Afloat
   { r: "afloat", t: "mc", q: "Who wears a life jacket on a canoe trip?",
-    a: "Everyone, fitted and buckled, the whole time",
+    a: "Everyone, Coast Guard-approved, fitted and buckled",
     w: ["Only the nonswimmers in the group", "Only whoever sits in the front seat", "Only once the water gets rough"] },
   { r: "afloat", t: "mc", q: "Nonswimmers on a trip afloat can go out how?",
-    a: "Only with a swimmer buddy, on calm water",
-    w: ["Alone, as long as they stay near shore", "Anywhere, as long as they hold a paddle", "In their own kayak, at the very back"] },
+    a: "In a two-person boat on calm water, with an adult swimmer",
+    w: ["Alone, as long as they stay near shore", "Anywhere, as long as they hold onto a paddle", "In their own kayak, at the very back of the group"] },
   { r: "afloat", t: "mc", q: "Where does the float plan go before the trip?",
     a: "To someone at home who knows when to expect you",
     w: ["In the bottom of your dry bag, under the snacks", "In the trash once everyone is out on the water", "Nowhere, since float plans are only for big boats"] },
@@ -244,7 +241,7 @@ export const BANK = [
     a: "Low, under the smoke",
     w: ["Standing tall, to move fast", "Up high, where you can see", "In the middle of the room"] },
   { r: "transport", t: "mc", q: "You're alone and someone is down in a smoky room. Which move?",
-    a: "Clothes drag, headfirst, staying low",
+    a: "Clothes drag, pulling them headfirst",
     w: ["Lift them onto your back and stand", "Roll them along the floor", "Walk them out arm in arm"] },
   { r: "transport", t: "mc", q: "Alone, you need to get a buddy with a sprained ankle 25 yards to camp. How?",
     a: "Walking assist: they lean on you and hop",
@@ -258,7 +255,7 @@ export const BANK = [
 
   // 7c Heart attack and CPR
   { r: "heart", t: "order", q: "Put the start of CPR in order.",
-    steps: ["Make sure the scene is safe", "Tap and shout", "Call 911 and send for an AED", "Check for breathing", "Start chest compressions"] },
+    steps: ["Make sure the scene is safe", "Tap and shout to check them", "No response, not breathing: call 911, get an AED", "Start chest compressions"] },
   { r: "heart", t: "mc", q: "Which is one of the five common heart attack signals?",
     a: "Pain in an arm, the back, neck or jaw",
     w: ["A sudden itchy rash spreading on the skin", "A high fever with the chills", "One side of the face drooping"] },
@@ -290,7 +287,7 @@ export const BANK = [
     w: ["Throw a big pot of water on it to put it out", "Blow on it hard like a candle", "Cover it with a stack of paper"] },
   { r: "utilities", t: "mc", q: "Someone is being shocked by an appliance. What first?",
     a: "Cut the power before you touch them",
-    w: ["Pull them away with your bare hands", "Pour water on them to cool them off", "Grab the cord and yank it out hard"] },
+    w: ["Pull them away with your bare hands", "Pour water on them to cool them off", "Push them off it with your bare hand"] },
   { r: "utilities", t: "mc", q: "A power line is down across the driveway. What do you do?",
     a: "Stay far away and call 911",
     w: ["Move it aside with a dry stick", "Step right over it carefully", "Drive over it nice and slow"] },
@@ -313,8 +310,8 @@ export const BANK = [
   { r: "plan", t: "mc", q: "The power's out at night. What do you use for light?",
     a: "Flashlights", w: ["Candles", "A camp stove", "Matches"] },
   { r: "plan", t: "mc", q: "Where can a generator run during an outage?",
-    a: "Outdoors only",
-    w: ["In the garage with the door open", "In the kitchen by a window", "Basement"] },
+    a: "Outdoors, far from doors, windows and vents",
+    w: ["In the garage with the big door open", "In the kitchen, right by an open window", "Down in the basement"] },
   { r: "plan", t: "mc", q: "The power's out. What about the fridge?",
     a: "Keep it closed",
     w: ["Open it often to check", "Prop it wide open", "Unplug it and empty it"] },
