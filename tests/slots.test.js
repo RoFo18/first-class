@@ -60,6 +60,9 @@ for (const q of BANK) {
   if (!audit.includes(q.id + ",")) bad("question missing from audit " + q.id);
 }
 
+// Every question has a short explanation shown after he answers.
+for (const q of BANK) { if (!q.x) bad("no explanation " + q.id); else if (q.x.split(" ").length > 30) bad("explanation too long " + q.id); }
+
 // 3f. Wrong options never repeat the answer, and no question tests the same idea twice by wording.
 const seenQ = new Set();
 for (const q of BANK) { const k = q.r + "|" + (q.q || "").toLowerCase(); if (seenQ.has(k)) bad("duplicate question text " + q.id); seenQ.add(k); }

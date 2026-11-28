@@ -95,7 +95,8 @@ function result(run, q, ok, answerText) {
   save();
   const fb = document.getElementById("fb");
   fb.innerHTML = `<div class="fb ${ok ? "ok" : "no"}"><p class="verdict">${pickLine(ok ? YES : NO)}</p>
-    ${ok ? "" : `<p>${esc(answerText).replace(/\n/g, "<br>")}</p>`}
+    ${ok || (q.t === "mc" && q.x) ? "" : `<p>${esc(answerText).replace(/\n/g, "<br>")}</p>`}
+    ${q.x ? `<p class="why">${esc(q.x)}</p>` : ""}
     <button class="primary" id="next">Next</button></div>`;
   fb.scrollIntoView({ block: "nearest" });
   document.getElementById("next").onclick = () => { run.i++; show(run); };

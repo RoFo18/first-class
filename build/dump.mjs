@@ -8,5 +8,6 @@ for (const k of keys) {
     if (q.t === "mc") console.log(`Q ${q.id}${q.img ? (q.img.src.startsWith("img/") ? " [diagram " + q.img.src + "]" : " [photo]") : ""}: ${q.q} => ${q.a} | wrong: ${q.w.join(" / ")}`);
     else if (q.t === "order") console.log(`ORDER ${q.id}: ${q.q} :: ${q.steps.join(" > ")}`);
     else console.log(`MATCH ${q.id}: ${q.q} :: ${q.pairs.map((p) => p.join(" = ")).join("; ")}`);
+    console.log(`   explanation: ${q.x}`);
   }
 }

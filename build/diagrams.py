@@ -47,7 +47,7 @@ b += rope("M262,176 L250,240", 10) + rope("M262,120 C258,150 262,165 266,176")
 b += rope("M266,176 L334,120")
 b += rope("M334,120 C338,150 336,165 338,176")
 b += rope("M338,176 L370,260")
-b += t(470, 70, "X on the front", 26, BLUE, bold=True) + L(400, 80, 304, 146, MU, 2)
+b += t(470, 70, "X in front", 26, BLUE, bold=True) + L(400, 80, 304, 146, MU, 2)
 b += t(120, 260, "Two wraps", 26, INK, bold=True) + L(170, 238, 252, 186, MU, 2)
 D["clove.svg"] = svg(600, 290, b)
 
@@ -183,7 +183,7 @@ b += C(110, 168, 16, GR, INK, 3) + L(116, 184, 60, 236, MU, 12) + L(60, 236, 40,
 b += L(104, 196, 148, 222, MU, 8)
 b += arrow(110, 140, 30, 140, RED, 5)
 b += t(400, 180, "Stay low", 28, RED, bold=True)
-b += t(220, 314, "Grab clothes at shoulders", 24, INK, bold=True)
+b += t(220, 314, "Grab the clothes", 26, INK, bold=True)
 D["drag.svg"] = svg(600, 330, b)
 
 # CPR: shoulders over the chest, arms straight

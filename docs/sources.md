@@ -9,7 +9,7 @@ is not available online, so where it couldn't be read, the newer national guidan
 ## Requirements
 - First Class rank requirements, Scouts BSA Handbook pp. 447-449. Scouting America. File dated Dec 12, 2025.
   https://www.scouting.org/wp-content/uploads/2025/12/First-Class.pdf
-- Advancement requirement corrections (1a). Scouting America. No date shown.
+- Advancement requirement corrections (1a). Scouting America. Page undated; retrieved Nov 27, 2026.
   https://www.scouting.org/program-updates/advancement-requirements/
 
 ## Heart attack and CPR (7c)
@@ -24,27 +24,27 @@ is not available online, so where it couldn't be read, the newer national guidan
 ## Bandages and moving people (7a, 7b)
 - Snug but not cutting off circulation; loosen if pale, cold, numb or tingly; a compression wrap may be used for an ankle sprain without compromising circulation.
   AHA and Red Cross, 2024 Guidelines for First Aid, Circulation, Nov 14, 2024. https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
-- Figure-eight wrap for the ankle. NHS, How do I apply a bandage? https://www.nhs.uk/common-health-questions/accidents-first-aid-and-treatments/how-do-i-apply-a-bandage/
+- Figure-eight wrap for the ankle. NHS, How do I apply a bandage? Page undated; retrieved Nov 27, 2026. https://www.nhs.uk/common-health-questions/accidents-first-aid-and-treatments/how-do-i-apply-a-bandage/
 - Sling plus binder (swathe) for a collarbone injury. MedlinePlus, Slings, reviewed Nov 2, 2023. https://medlineplus.gov/ency/article/000017.htm ; Mount Sinai, How to make a sling. https://www.mountsinai.org/health-library/injury/how-to-make-a-sling
 - Leave injured people where they are unless the area is unsafe; then move them if it is safe to do so.
   AHA and Red Cross, 2024 Guidelines for First Aid (above).
-- Clothes drag and blanket drag, walking assist, two-person seat carry: American Red Cross First Aid/CPR/AED emergency moves (as summarized by Red Cross on Sharecare, https://www.sharecare.com/health/first-aid-risks/using-two-person-seat-carry).
+- Clothes drag and blanket drag, walking assist, two-person seat carry: American Red Cross First Aid/CPR/AED emergency moves (Red Cross First Aid/CPR/AED Participant's Manual, current edition; summary page undated, retrieved Nov 27, 2026, https://www.sharecare.com/health/first-aid-risks/using-two-person-seat-carry).
 
 ## Utilities, home plan and water (7d, 7e, 7f)
-- Gas leak: evacuate, no switches or flames, call from a safe place. SDG&E, Gas Leaks. https://www.sdge.com/safety/gas-safety/gas-leaks
-- Downed lines and generators: SDG&E, Staying Safe With Electricity and Natural Gas. https://www.sdge.com/sites/default/files/Staying%20Safe%20With%20Electricity%20and%20Natural%20Gas.pdf
+- Gas leak: evacuate, no switches or flames, call from a safe place. SDG&E, Gas Leaks (undated; retrieved Nov 27, 2026). https://www.sdge.com/safety/gas-safety/gas-leaks
+- Downed lines and generators: SDG&E, Staying Safe With Electricity and Natural Gas (undated; retrieved Nov 27, 2026). https://www.sdge.com/sites/default/files/Staying%20Safe%20With%20Electricity%20and%20Natural%20Gas.pdf
 - Boil water: bring clear water to a rolling boil for 1 minute; boiling doesn't remove chemicals.
-  CDC, How to Make Water Safe in an Emergency. https://www.cdc.gov/water-emergency/about/ ; CDC Boil Water Advisory PSA. https://www.cdc.gov/natural-disasters/psa-toolkit/boil-water-advisory.html
+  CDC, How to Make Water Safe in an Emergency (retrieved Nov 27, 2026). https://www.cdc.gov/water-emergency/about/ ; CDC Boil Water Advisory PSA. https://www.cdc.gov/natural-disasters/psa-toolkit/boil-water-advisory.html
 - Hidden water: hot-water tank (power or gas off first), pipes, ice cubes; not toilet bowls, radiators, waterbeds or pools.
-  FEMA and Red Cross, Food and Water in an Emergency. https://www.fema.gov/pdf/library/f&web.pdf ; FEMA, Emergency water sources. https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water
+  FEMA and Red Cross, Food and Water in an Emergency (FEMA 477, 2004; still FEMA's current guidance, retrieved Nov 27, 2026). https://www.fema.gov/pdf/library/f&web.pdf ; FEMA, Emergency water sources. https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water
 
 ## Weather (5b, 5c, 5d)
 - No safe place outside in a thunderstorm; get to a substantial building or hard-topped vehicle; the lightning crouch is no longer recommended (so the app doesn't teach it).
-  NWS, Lightning Safety Overview and Lightning Crouch. https://www.weather.gov/safety/lightning-safety-overview ; https://www.weather.gov/safety/lightning-crouch
+  NWS, Lightning Safety Overview and Lightning Crouch (retrieved Nov 27, 2026; crouch dropped by NWS in 2008). https://www.weather.gov/safety/lightning-safety-overview ; https://www.weather.gov/safety/lightning-crouch
 - Never walk into flood water; turn around. NWS, Turn Around Don't Drown, updated Sep 22, 2026. https://www.weather.gov/safety/flood-turn-around-dont-drown
 
 ## Aquatics (6b, 6e)
-- Safety Afloat, nine points. Scouting America Guide to Safe Scouting. https://www.scouting.org/health-and-safety/gss/gss02/
+- Safety Afloat, nine points. Scouting America Guide to Safe Scouting (current edition, retrieved Nov 27, 2026). https://www.scouting.org/health-and-safety/gss/gss02/
 - Line tender rescue: bowline loop over one shoulder and under the other arm; tender braced, low, leaning back, pulls hand over hand. Scouting America, Lifesaving merit badge pamphlet (2024 printing).
 
 ## Native plants (5a, La Jolla)
@@ -55,3 +55,8 @@ is not available online, so where it couldn't be read, the newer national guidan
 ## Second Class mistakes checked
 Burns, shock, severe hypothermia, severe bleeding and punctures are Second Class topics and are not taught in this app,
 so none of those lines appear. Hands-only CPR for untrained rescuers and breaths after drowning are taught in 7c as above.
+
+## Generator placement and electrical shock
+- Generators outdoors, away from doors, windows and vents. CDC, Use a Generator Safely (retrieved Nov 27, 2026). https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html
+- Cut power before touching someone being shocked. Mayo Clinic, Electrical shock: First aid (retrieved Nov 27, 2026). https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695
+- Never go back into a burning building; tell firefighters. U.S. Fire Administration fire escape planning (retrieved Nov 27, 2026). https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/escape-planning/
