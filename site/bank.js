@@ -29,8 +29,8 @@ export const BANK = [
   { r: "garbage", t: "mc", q: "There's cooking grease left in the pan. Now what?", x: "Let it harden, scrape it into the trash and carry it out. Never pour it out.",
     a: "Let it harden, then pack it out",
     w: ["Pour it on the ground behind camp", "Pour it slowly into the creek nearby", "Leave it to burn in the fire ring"] },
-  { r: "garbage", t: "mc", q: "At night, where does the trash bag go?", x: "Trash smells like food to an animal, so it gets stored like food.",
-    a: "Locked up or hung, out of animals' reach",
+  { r: "garbage", t: "mc", q: "When you leave camp or go to bed, where does the trash go?", x: "Trash smells like food to an animal, so it gets stored like food.",
+    a: "Stored the way the site's rules say",
     w: ["Inside your tent, right next to you", "Open on the ground by the fire ring", "Hanging from your tent's door zipper"] },
 
   // 3a When to use lashings
@@ -99,7 +99,7 @@ export const BANK = [
     w: ["How fast you're walking along", "Which way is downhill from you", "How far you've hiked today"] },
   { r: "gps", t: "mc", q: "You'll use a phone GPS app where there's no signal. What do you do first?", x: "No signal out there means no maps unless you downloaded them first.",
     a: "Download offline maps before you go",
-    w: ["Turn on airplane mode at the house first", "Delete your other apps to save space", "Charge it once you reach the trailhead"] },
+    w: ["Turn off location services to save battery", "Delete your other apps to save space", "Charge it once you reach the trailhead"] },
   { r: "gps", t: "mc", q: "What do you carry along with the GPS?", x: "Batteries die. A map and compass don't.",
     a: "A map and compass, in case the battery dies",
     w: ["A spare charging cord, a snack and nothing else", "A printed photo of the trailhead sign", "Nothing extra beyond the GPS itself"] },
@@ -151,7 +151,7 @@ export const BANK = [
     w: ["Flooding could happen later today. Just stay alert", "The flood season is starting next month", "A flood came through here last year"] },
   { r: "extreme", t: "mc", q: "How do you learn ahead of time what extreme weather a trip could bring?", x: "Check the forecast and alerts, think about the season, and ask the people who run the place.",
     a: "Check forecasts, alerts and the season; ask rangers",
-    w: ["Just wait and see what happens once you're out there", "Ask a friend who went there a few years back", "Go by what the weather did on your last trip"] },
+    w: ["Just wait and see what happens once you're out there", "Pick a date and hope for good weather", "Go by what the weather did on your last trip"] },
   { r: "extreme", t: "mc", q: "A big heat wave is forecast for your hike day. Good plan B?", x: "Change the time, the route or the day to stay out of the worst of it.",
     a: "Go early on a shorter route, or move the day",
     w: ["Go at noon and pack less water to save weight", "Keep the plan exactly and leave the hats home", "Run the whole route so you finish sooner"] },
@@ -192,7 +192,7 @@ export const BANK = [
   { r: "position", t: "mc", q: "What's the right way to sit in a canoe?", x: "Low and centered keeps the canoe steady.",
     a: "Low and centered, kneeling or on the seat",
     w: ["Up on the gunwale so you get a better view", "Leaning out over one side to steer", "Standing, so you can see what's ahead"] },
-  { r: "position", t: "mc", q: "You need to switch seats in the middle of the lake. How?", x: "Stay low, hold both gunwales, step along the center line, one person at a time.",
+  { r: "position", t: "mc", q: "You need to change places in the canoe. How?", x: "Stay low, hold both gunwales, step along the center line, one person at a time.",
     a: "Stay low, hold both gunwales, step along the center",
     w: ["Stand up and walk across quickly before it starts to rock", "Climb along the top of one gunwale, holding on", "Hop over to the other seat in one quick jump"] },
   { r: "position", t: "mc", q: "Why keep your weight low and centered in a boat?", x: "Weight high or off to one side, and over you go.",
@@ -235,7 +235,7 @@ export const BANK = [
     w: ["Wrap another layer", "Raise it and wait", "Tighten it more"] },
   { r: "bandages", t: "mc", q: "Bandaging a head wound, where does the knot go?", x: "Tie the knot away from the wound.",
     a: "Away from the wound",
-    w: ["Right on top of the wound", "Under the chin", "Over one eye"] },
+    w: ["Right on top of the wound", "Pressed onto the dressing", "Over one eye"] },
 
   // 7b Moving an injured person
   { r: "transport", t: "mc", q: "Getting someone out of a smoky room, where do you stay?", x: "Smoke rises. The cleaner air is down low.",

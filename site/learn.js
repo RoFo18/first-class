@@ -59,8 +59,9 @@ export const REQS = {
         "Let it cool and harden, then scrape it into the trash and pack it out.",
         "Never pour it on the ground or into water.",
       ] },
-      { h: "At night", p: [
-        "Trash smells like food to an animal. Lock it in a bear box or hang it out of reach. A car only where the rules allow it. Many bear-country parks, like Yosemite, don't.",
+      { h: "When you leave camp or go to bed", p: [
+        "Trash smells like food to an animal. Store it the way the site's rules say: a bear box, a bear canister, or hung where hanging is allowed.",
+        "A car only where the rules allow it.",
       ] },
     ],
   },
@@ -468,8 +469,8 @@ export const REQS = {
       ] },
       { h: "Hidden water in the house", p: [
         "The water heater tank. Turn off its power or gas first.",
-        "Ice cubes.",
-        "Water still in the pipes.",
+        "Ice cubes made before the water went bad.",
+        "Water still in the pipes. If officials say the town water may be dirty, shut off the main water valve first so it can't get in.",
         "Not the pool, the toilet bowl, or a waterbed.",
       ] },
       { h: "Not sure it's safe? Boil it", p: [

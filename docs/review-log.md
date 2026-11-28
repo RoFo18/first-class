@@ -60,3 +60,9 @@ No safety problems in the new explanations.
 ## Pass 8 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
 1. "Never in bear country" was a false absolute (Rocky Mountain NP allows a locked car). Now: a car only where the rules allow it; many bear-country parks, like Yosemite, don't.
 2. Added the CDC high-altitude boil time (three minutes high in the mountains) to the water card. Not tested; the one-minute answer stays.
+
+## Pass 9 (Nov 27, 2026): NOT CLEAN, 6 findings, all fixed
+1. Trash card named Yosemite next to "hang it", but Yosemite bans hanging. Card is now "When you leave camp or go to bed": store it the way the site's rules say (bear box, bear canister, or hung where hanging is allowed; a car only where allowed). Question and expected answer updated.
+2. Hidden water: ice only if made before the water went bad; shut off the main valve first if officials say town water may be dirty (CDC).
+3-5. Three wrong options that were arguably right replaced ("under the chin", "airplane mode", "ask a friend who went").
+6. Seat-change question no longer frames it as routine in the middle of the lake.
