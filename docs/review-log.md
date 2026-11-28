@@ -74,3 +74,6 @@ No safety problems in the new explanations.
 ## Pass 11 (Nov 27, 2026): NOT CLEAN, 2 findings, both fixed
 1. Untrained-CPR answer now includes calling 911 first (AHA Hands-Only CPR is two steps).
 2. Take-down question now states the site says nothing can stay, so "leave it for the next patrol" is clearly wrong; explanation fixed.
+
+## Pass 12 (Nov 27, 2026): CLEAN
+No material findings. Took the optional note: the "don't count" card now names Bermuda buttercup by its five-petal flowers, so it can't be confused with deerweed.

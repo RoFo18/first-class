@@ -61,7 +61,7 @@ export const REGION = {
       ] },
       { h: "These don't count", p: [
         "Ice plant, the thick-leaved mat on the bluffs. It was brought in.",
-        "The purple sea lavender all over the bluff, the yellow clover-leaf flowers, the nasturtiums, the palms and the aloes. All brought in too.",
+        "The purple sea lavender all over the bluff, Bermuda buttercup (big yellow five-petal flowers over clover-like leaves), the nasturtiums, the palms and the aloes. All brought in too.",
       ] },
     ],
     extreme: [
