@@ -15,9 +15,6 @@ export const BANK = [
   { r: "impacts", t: "mc", q: "What are the Outdoor Code and Leave No Trace protecting?",
     a: "The land, water, wildlife and the next group's visit",
     w: ["Your patrol's spot at the very front of the trail line", "The fastest possible route to the campsite", "Your gear from getting muddy on the trip"] },
-  { r: "impacts", t: "mc", q: "A favorite lake area keeps getting trashed. What often happens next?",
-    a: "It gets closed to everyone",
-    w: ["It gets a bigger parking lot", "Rangers stop checking on it", "It becomes a free campsite"] },
 
   // 2d Camp trash and dishwater
   { r: "garbage", t: "mc", q: "Dinner's done and there are food scraps left. Where do they go?",
@@ -60,7 +57,7 @@ export const BANK = [
   // 3c Lashings
   { r: "lashings", t: "mc", q: "Which lashing is this?", img: { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Square_Lashing.jpg/960px-Square_Lashing.jpg", credit: "Photo: S.M.M. Musabbir Uddin, CC BY-SA 4.0, via Wikimedia Commons" },
     a: "Square lashing", w: ["Shear lashing", "Diagonal lashing", "Timber hitch"] },
-  { r: "lashings", t: "mc", q: "Which lashing is shown here?", img: { src: "img/shear-q.svg" },
+  { r: "lashings", t: "mc", q: "Which lashing is in this drawing?", img: { src: "img/shear-q.svg" },
     a: "Shear lashing", w: ["Square lashing", "Diagonal lashing", "Clove hitch"] },
   { r: "lashings", t: "mc", q: "Which lashing does this drawing show?", img: { src: "img/diagonal-q.svg" },
     a: "Diagonal lashing", w: ["Square lashing", "Shear lashing", "Timber hitch"] },

@@ -32,3 +32,8 @@ Pushed back:
 8. Removed a duplicate wrong option in the shock question.
 9. Clove hitch question no longer allows the bowline as arguably right.
 10. Plant walk keeps the Scout on the trail and back from the bluff edge; surfgrass only at a calm low tide, watching the waves.
+
+## Pass 3 (Nov 27, 2026): NOT CLEAN, 3 small findings, all fixed; no safety errors found
+1. "Control" card and question didn't trace: added "knows a course runs control to control" to the 4a expected answers (core knowledge to run the course).
+2. Removed a duplicate in 1b ("trashed places get closed" restated "the next group's visit").
+3. The dump labeled the two lashing diagram questions as photos; the dump now labels them as diagrams, and the stems match.

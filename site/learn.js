@@ -38,7 +38,7 @@ export const REQS = {
       { h: "Why the Code and Leave No Trace matter", p: [
         "One footprint is nothing. Thousands of campers a year is a lot of footprints.",
         "They keep the land, water and wildlife healthy.",
-        "They keep the place open and good for the next group. Trashed places get closed.",
+        "They keep the place good for the next group.",
       ] },
     ],
   },

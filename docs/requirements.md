@@ -80,6 +80,7 @@ Use lashings to make a useful camp gadget or structure.
 ### 4a. KEPT [orienteering]
 Using a map and compass, complete an orienteering course that covers at least one mile and requires measuring the height and/or width of designated items (tree, tower, canyon, ditch, etc.).
 Expected (core knowledge to complete the course):
+- Knows a course runs control to control: marked points, each giving a bearing and distance to the next.
 - Follow a bearing: set it on the compass, turn until the needle is boxed, sight a landmark, walk to it, repeat.
 - Measure distance by pace count (a pace is two steps); know your pace count from a measured course.
 - Measure height (one method, the stick method).
